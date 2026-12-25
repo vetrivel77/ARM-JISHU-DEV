@@ -1,0 +1,12 @@
+../Core/Src/W25X16A.c:18:6:CS_LOW	8	static
+../Core/Src/W25X16A.c:23:6:CS_HIGH	8	static
+../Core/Src/W25X16A.c:28:6:SPI_WRITE	8	static
+../Core/Src/W25X16A.c:34:6:SPI_READ	8	static
+../Core/Src/W25X16A.c:39:6:SPI_JDEC_VERIFY	16	static
+../Core/Src/W25X16A.c:48:6:SPI_SECTOR_ERASE	16	static
+../Core/Src/W25X16A.c:64:6:SPI_WRITE_ENABLE	16	static
+../Core/Src/W25X16A.c:72:9:SPI_WEL_STSCHECK	32	static
+../Core/Src/W25X16A.c:119:19:flash_read	24	static
+../Core/Src/W25X16A.c:138:9:flash_read_status	16	static
+../Core/Src/W25X16A.c:106:19:flash_wait_busy	16	static
+../Core/Src/W25X16A.c:83:19:flash_page_program	24	static
